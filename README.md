@@ -11,11 +11,14 @@
     </a>
     <img src="https://img.shields.io/github/v/release/JustACodingFrog/plex-wrapped?style=for-the-badge&color=181822" alt="Latest Release" />
   </p>
+
+  <br />
+  <img src="preview.png" alt="Plex Wrapped" width="420" />
 </div>
 
 ---
 
-## ✨ Features
+## Features
 
 * **Sign in with Plex (Default):** Opens Plex login right inside the app—no external browser redirects, no config files, and nothing saved to disk.
 * **Optional Tautulli Mode:** Already run Tautulli? Expand the drawer for deeper stats including play durations, peak listening hour, biggest binge day, top albums, and top devices.
@@ -25,7 +28,7 @@
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 1. Go to the **[Download Page](https://justacodingfrog.github.io/plex-wrapped/)** or grab `PlexWrapped.exe` directly from the **[Latest Release](https://github.com/JustACodingFrog/plex-wrapped/releases/latest)**.
 2. Launch `PlexWrapped.exe`.
@@ -34,14 +37,14 @@
 
 ---
 
-## 🔒 Privacy
+## Privacy
 
 * **Zero data stored:** Your Plex token, username, and Tautulli API key stay in memory only while the app is open and are cleared as soon as you close it.
 * **No automatic downloads:** Nothing is saved to your computer unless you click the in-app **Save** button.
 
 ---
 
-## 🛠️ Build from Source
+## Build from Source
 
 Requires Python 3.10+ on Windows.
 
